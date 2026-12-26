@@ -11,7 +11,7 @@ class SoftwareEngineer:
         self.last_name = "Obba"
         self.nickname = "iobba"
         self.role = "Software Engineer"
-        self.languages = ["Python", "C", "C++", "JavaScript", "SQL"]
+        self.languages = ["Python", "C", "C++", , "Java", "JavaScript", "SQL"]
         self.technologies = ["FastAPI", "Django", "PostgreSQL/MongoDB", "GraphQL/Rest API", "React", "Docker", "Kubernetes", "Kafka", "Pybind11", "CMake"]
         self.tools =  ["Git", "Linux", "VSCode", "PyCharm", "Vim", "Postman"]
 
@@ -29,7 +29,7 @@ me.introduce()
 me.projects()
 me.say_thanks()
 ```
-[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,javascript)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,java,javascript)](https://skillicons.dev)
 
 [![My Skills](https://skillicons.dev/icons?i=fastapi,django,postgresql,mongodb,react,graphql,docker,kubernetes,kafka,github,linux,cmake)](https://skillicons.dev)
 
